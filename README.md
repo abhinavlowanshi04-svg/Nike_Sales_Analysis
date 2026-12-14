@@ -254,4 +254,8 @@ I enjoy transforming raw data into meaningful insights that help businesses make
 
 ⭐ If you find this project useful, feel free to explore the repository and share your feedback.
 
+<<<<<<< HEAD
 **Thank you for visiting my project!**
+=======
+**Thank you for visiting my project!**
+>>>>>>> eeb023bc0bbe1a50cf1d5e91fa72cfdad8bf8865
